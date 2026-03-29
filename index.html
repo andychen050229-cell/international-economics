@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>國際經濟學 International Economics</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;700&family=Source+Code+Pro:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Mobile menu toggle -->
+  <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Sidebar -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-icon">🏦</div>
+      <h1>國際經濟學</h1>
+      <p class="sidebar-subtitle">International Economics</p>
+    </div>
+    <ul class="nav-list" id="navList">
+      <!-- Dynamically populated -->
+    </ul>
+    <div class="sidebar-footer">
+      <p>Content sourced from Notion</p>
+      <p class="sidebar-update" id="lastUpdate"></p>
+    </div>
+  </nav>
+
+  <!-- Overlay for mobile -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Main content -->
+  <main class="content" id="content">
+    <!-- Welcome page -->
+    <div class="welcome" id="welcomePage">
+      <div class="welcome-inner">
+        <div class="welcome-icon">🏦</div>
+        <h1>國際經濟學</h1>
+        <h2>International Economics</h2>
+        <p class="welcome-desc">選擇左側選單中的章節開始學習</p>
+        <div class="chapter-grid" id="chapterGrid">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Article content (hidden by default) -->
+    <article class="article" id="articleContent" style="display:none">
+      <header class="article-header">
+        <div class="article-breadcrumb">
+          <a href="#" onclick="showWelcome(); return false;">首頁</a>
+          <span>/</span>
+          <span id="articleBreadcrumb"></span>
+        </div>
+        <h1 id="articleTitle"></h1>
+      </header>
+      <div class="article-body" id="articleBody"></div>
+      <footer class="article-footer">
+        <div class="article-nav">
+          <a class="nav-prev" id="navPrev" href="#">← 上一章</a>
+          <a class="nav-next" id="navNext" href="#">下一章 →</a>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Progress bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="js/app.js"></script>
+  <!-- Content modules loaded dynamically -->
+</body>
+</html>
